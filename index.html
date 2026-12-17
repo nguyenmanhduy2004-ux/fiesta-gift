@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>プレゼント支援アプリ | 大切な人に、小さなサプライズ。</title>
+<meta name="description" content="恋人の「これ、いいな」をそっとメモ。誕生日や記念日、なんでもない日のプレゼントを、贈り方やメッセージと一緒に考えられるアプリです。">
+<meta name="theme-color" content="#fff4d6">
+<link rel="stylesheet" href="styles.css">
+</head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="gift" viewBox="0 0 24 24"><path d="M4 11v10h16V11M2 7h20v4H2zM12 7v14M12 7C9-2 1 4 7 7m5 0c3-9 11-3 5 0"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v18l-7-5-7 5z"/></symbol>
+</defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="love"><path d="M0 21C-5 16-26 3-23-11C-21-23-6-24 0-13C6-24 21-23 23-11C26 3 5 16 0 21Z" fill="currentColor"/><path d="M-16-10q1-4 5-4" fill="none" stroke="white" stroke-width="3"/></g>
+<g id="tw"><path d="M0-23Q3-3 19 0Q3 3 0 23Q-3 3-19 0Q-3-3 0-23" fill="#fff"/></g>
+<g id="star"><path d="M0-24L8-10 24-8 13 4 16 20 0 13 -16 20 -13 4 -24-8 -8-10Z" fill="#ffd23f"/></g>
+<g id="wheel"><circle r="32" fill="#281b43"/><circle r="17" fill="white" stroke-width="5"/><circle r="6" fill="#1b1033" stroke="none"/></g>
+<symbol id="mark" viewBox="0 0 50 50"><g stroke="#1b1033" stroke-width="3" stroke-linejoin="round" transform="rotate(-8 25 25)"><rect x="7" y="20" width="36" height="25" rx="5" fill="#ff5794"/><path d="M25 16C8-12-7 18 25 16C57 18 42-12 25 16Z" fill="#ffd23f"/><rect x="4" y="15" width="42" height="11" rx="3" fill="#ff5794"/><path fill="#ffd23f" d="M21 15h8v30h-8z"/></g></symbol>
+<symbol id="van" viewBox="0 0 540 540">
+<g stroke="#1b1033" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<use href="#tw" transform="translate(88 142) scale(.8)"/><use href="#tw" transform="translate(432 225) scale(.86)"/>
+<use href="#love" transform="translate(307 108) rotate(13) scale(.85)" color="#fff"/>
+<use href="#star" transform="translate(346 181) rotate(12) scale(.72)"/>
+<use href="#tw" transform="translate(346 444) scale(.67)"/>
+<path d="M95 413l-6 12m-8-26-13 4M365 106l-5 14m24 1-12 9" fill="none" stroke="#fff" stroke-width="7"/>
+<g transform="rotate(-7 260 290)">
+<path d="M28 255H68M38 282H75M24 311H52" fill="none" stroke-width="8"/>
+<path d="M83 385C62 394 34 373 48 354C28 348 26 321 55 324Q56 295 82 307Q95 312 94 330Q122 343 99 360Z" fill="#fff"/>
+<path d="M50 354q8-9 17-4" stroke-width="4" fill="none"/>
+<g stroke-width="8">
+<path d="M197 214C134 217 99 184 126 146C149 111 183 166 197 194C211 156 247 116 269 148C299 193 247 220 197 214" fill="#ffd23f"/>
+<path d="M146 171Q167 169 188 199M249 170Q230 173 210 198" fill="none" stroke-width="6"/>
+<rect x="176" y="180" width="44" height="37" rx="14" fill="#ffac38"/>
+<path d="M285 262H379Q397 262 408 275L451 326Q461 333 461 352V375Q461 385 451 385H284Z" fill="#ffd23f"/>
+<path d="M341 280H381Q387 280 394 288L424 325H341Z" fill="#b5eeef" stroke-width="6"/>
+<path d="M353 294L353 306M366 294L366 306" stroke="#fff" stroke-width="6"/>
+<path d="M336 340H354" stroke-width="6"/>
+<path d="M447 341H461V357H447Q436 350 447 341" fill="#fff" stroke-width="5"/>
+<rect x="86" y="220" width="221" height="157" rx="16" fill="#fffdf9"/>
+<path d="M91 346H303V372H91Z" stroke="none" fill="#ffc2da"/>
+<rect x="74" y="201" width="245" height="44" rx="12" fill="#fff"/>
+<path d="M170 202H223V377H170Z" fill="#ffd23f"/>
+<path d="M169 247H223" fill="none"/>
+<rect x="77" y="364" width="394" height="25" rx="10" fill="#ff91ba"/>
+<use href="#wheel" transform="translate(142 385)"/><use href="#wheel" transform="translate(393 385)"/>
+</g>
+<use href="#love" transform="translate(197 302) scale(1.52)" color="#ff3d7f"/>
+<g fill="#1b1033" stroke="none"><ellipse cx="125" cy="286" rx="7" ry="11"/><ellipse cx="268" cy="286" rx="7" ry="11"/><g fill="#ff9fc1"><ellipse cx="118" cy="308" rx="14" ry="8"/><ellipse cx="275" cy="308" rx="14" ry="8"/></g></g>
+<path d="M187 299Q196 314 207 299" fill="none" stroke-width="5"/>
+</g>
+<use href="#love" transform="translate(225 462) rotate(-14) scale(.55)" color="#ffc2da"/>
+</g></symbol>
+<symbol id="cake" viewBox="0 0 100 100">
+<g stroke="#1b1033" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<rect x="10" y="76" width="80" height="10" rx="5" fill="#aadac3"/>
+<rect x="16" y="43" width="68" height="33" rx="5" fill="#ffd23f"/><path d="M17 63h65" stroke="#ff659d" stroke-width="6"/>
+<path d="M15 54V44Q15 36 23 36H77Q85 36 85 44V51Q84 64 73 55Q64 48 58 60Q49 70 43 55Q37 46 30 55Q19 64 15 54Z" fill="#fff4d6"/>
+<rect x="45" y="20" width="10" height="16" rx="2" fill="#ff85ac"/>
+<path d="M50 3Q35 18 50 20Q65 18 50 3Z" fill="#ffd23f" stroke-width="3"/>
+<path d="M26 21l-5-6M75 20l6-6"/></g></symbol>
+<symbol id="mail" viewBox="0 0 100 100"><g stroke="#1b1033" stroke-width="4" stroke-linejoin="round"><rect x="7" y="24" width="86" height="58" rx="8" fill="#ffc9dc"/><path d="M10 77l41-32 39 32" fill="#ffe3ed"/><path d="M9 27L46 57Q50 60 54 57L91 27Q88 23 82 23H17Q12 23 9 27Z" fill="#fff4d6"/><use href="#love" color="#ff3d7f" transform="translate(50 53) scale(.59)" stroke-width="6"/></g></symbol>
+<symbol id="cup" viewBox="0 0 100 100"><g stroke="#1b1033" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M68 38C106 32 91 72 66 68L68 57Q92 49 68 48Z" fill="#ffcf48"/>
+<path d="M13 31H72V60Q72 84 44 84Q13 84 13 60Z" fill="#ffcf48"/>
+<path d="M31 19Q23 14 30 7M47 19Q39 14 46 7" fill="none"/>
+<use href="#love" color="#ff5d97" transform="translate(43 57) scale(.61)" stroke-width="5"/></g></symbol>
+</defs></svg>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1116 0z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="house" viewBox="0 0 24 24"><path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 10h18m-12 5h6m-3-3v6"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m10 2-1 3-2 1-3-.5-2 4 2.5 2v2L2 15l2 4 3-.5 2 1 1 2.5h4l1-2.5 2-1 3 .5 2-4-2.5-1.5v-2L22 9.5l-2-4-3 .5-2-1-1-3z"/></symbol>
+</defs></svg>
+<a href="#main" class="skip-link">本文へ</a>
+<header class="fx-head"><div class="fx-head-inner">
+<a class="fx-logo" href="#home"><svg aria-hidden="true"><use href="#mark"/></svg>プレゼント支援アプリ</a>
+<nav id="tabs" aria-label="メインナビゲーション"></nav>
+<a href="#shops" class="btn map-cta"><svg class="icon"><use href="#pin"/></svg>お店を探す</a>
+</div></header>
+<div id="root"></div>
+<footer class="fx-foot">
+<div><p>© プレゼント支援アプリ　<span>体験版</span></p>
+<nav><a href="#ideas">ギフトメニュー</a><a href="#shops">お店を探す</a><a href="#settings">設定</a></nav>
+<div id="share"><a href="https://twitter.com/intent/tweet" target="_blank" rel="noopener noreferrer">X ↗</a><a href="https://line.me/R/share" target="_blank" rel="noopener noreferrer">LINE ↗</a><span id="fb" hidden><a href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener noreferrer">Facebook ↗</a></span></div>
+</div></footer>
+<template id="screen-anniversary-edit" data-title="記念日を登録"><main class="page" id="main">
+    <div class="page-head">
+      <div><p class="eyebrow">Occasion</p><h1 id="form-title">記念日を登録</h1><p class="lead">個人記念日または2人の共同記念日と、公開タイミングを設定します。</p></div>
+      <a class="btn btn-quiet" href="#home">ホームへ戻る</a>
+    </div>
+    <div class="split-layout">
+      <form class="card card-body stack" id="anniversary-form">
+        <fieldset class="field fieldset-reset">
+          <legend class="field-label">記念日の形式</legend>
+          <div class="radio-grid">
+            <label class="radio-card"><input type="radio" name="anniversaryKind" value="personal" checked><span><strong>個人記念日</strong><br><span class="subtle">自分のリストを共有</span></span></label>
+            <label class="radio-card"><input type="radio" name="anniversaryKind" value="joint"><span><strong>共同記念日</strong><br><span class="subtle">2人で互いのリストを共有</span></span></label>
+          </div>
+        </fieldset>
+        <div class="field" id="joint-partner-field" hidden>
+          <label for="joint-partner">共同参加者</label>
+          <select id="joint-partner" name="jointPartner">
+            <option value="">フレンドを選択してください</option>
+            <option value="佐藤 みなみ">佐藤 みなみ</option>
+            <option value="鈴木 直樹">鈴木 直樹</option>
+            <option value="山田 美咲">山田 美咲</option>
+          </select>
+          <p class="field-help">既存のフレンドを指定した時点で共同記念日が成立します。相手の承認は不要で、日付と公開日時は共通です。</p>
+        </div>
+        <div class="field"><label for="title">記念日の名前</label><input id="title" name="title" type="text" placeholder="例：わたしの誕生日" required></div>
+        <div class="grid-2">
+          <div class="field"><label for="type">種類</label><select id="type" name="type"><option>誕生日</option><option>交際記念日</option><option>クリスマス</option><option>その他</option></select></div>
+          <div class="field"><label for="date">初回の日付</label><input id="date" name="date" type="date" required><p class="field-help">この日付を過ぎると、翌年の同じ月日に自動更新されます。</p></div>
+        </div>
+        <div class="field">
+          <label for="reveal-at">公開日時（JST）</label>
+          <input id="reveal-at" name="revealAt" type="datetime-local" step="3600" required>
+          <p class="field-help">1時間単位で、登録時点から記念日当日の23:00まで設定できます。初期値は記念日当日の00:00です。</p>
+        </div>
+        <div class="btn-row"><button class="btn" type="submit">保存して次へ</button><button class="btn btn-danger" id="delete-anniversary" type="button" hidden>記念日を削除</button></div>
+      </form>
+      <aside class="stack">
+        <div class="notice notice-info"><span aria-hidden="true">2</span><div><strong>共同記念日は指定時に成立</strong><br>参加者ごとにリストを分け、記念日全体を編集できるのは作成者だけです。成立後に相手だけを変更することはできません。</div></div>
+        <div class="notice notice-info"><span aria-hidden="true">Lock</span><div><strong>公開後も変更可能</strong><br>公開日時を未来へ変更すると、商品・ヒントは新しい公開日時まで再び非公開になります。</div></div>
+        <div class="notice notice-info"><span aria-hidden="true">Next</span><div><strong>翌年度へ自動更新</strong><br>記念日翌日の00:00 JSTに予約状況をリセットし、欲しいもの・ヒントは次年度へ引き継ぎます。</div></div>
+        <div class="notice notice-info"><span aria-hidden="true">29</span><div><strong>2月29日の年次更新</strong><br>平年は2月28日として扱い、次のうるう年には2月29日へ戻します。</div></div>
+        <div class="card card-body"><h2>登録の流れ</h2><div class="timeline"><div class="timeline-item"><span class="timeline-dot">1</span><div><strong>記念日</strong><p class="subtle">日付と公開時期を設定</p></div></div><div class="timeline-item"><span class="timeline-dot">2</span><div><strong>欲しいもの</strong><p class="subtle">商品やヒントを登録</p></div></div><div class="timeline-item"><span class="timeline-dot">3</span><div><strong>記念日グループ</strong><p class="subtle">フレンドやリンクから参加者を招待</p></div></div></div></div>
+      </aside>
+    </div>
+  </main>
+  
+  </template>
+<template id="screen-home" data-title="ホーム"><main class="page" id="main">
+    <div class="fx-hero">
+  <div><div class="today"><span></span><b data-profile-name></b>さん、おかえり！</div>
+  <h1>あの人に、<br><mark>とっておき</mark>の<em>サプライズ。</em></h1>
+  <p>大切な日も、欲しいものも、ここにメモしよう。</p>
+  <div class="btn-row"><a class="btn" href="#anniversary-edit"><svg class="icon"><use href="#plus"/></svg>記念日を登録</a><a class="btn btn-secondary" href="#ideas"><svg class="icon"><use href="#gift"/></svg>ギフトを選ぶ</a></div></div>
+  <div class="fx-sticker" aria-hidden="true"><svg viewBox="0 0 540 540"><use href="#van"/></svg><b>FOR<br>YOU!</b></div>
+</div>
+<div class="quick">
+  <a href="#mine"><svg class="icon"><use href="#calendar"/></svg><span>自分の記念日</span><strong id="metric-own"></strong></a>
+  <a href="#friends"><svg class="icon"><use href="#gift"/></svg><span>共有された記念日</span><strong id="metric-shared"></strong></a>
+  <a href="#reservations"><svg class="icon"><use href="#bookmark"/></svg><span>予約中の候補</span><strong id="metric-reserved"></strong></a>
+</div>
+<div class="fx-notice" id="notification-summary"></div>
+
+
+    
+
+    <div class="section-head"><div><p class="eyebrow">For someone</p><h2>共有された記念日</h2></div></div>
+    <section class="grid-2" id="shared-anniversaries" aria-label="共有された記念日の一覧"></section>
+
+    <div class="section-head">
+      <div><p class="eyebrow">For me</p><h2>自分の記念日</h2></div>
+      <a class="btn btn-secondary btn-sm" href="#anniversary-edit">新しく登録</a>
+    </div>
+    <section class="grid-2" id="own-anniversaries" aria-label="自分の記念日の一覧"></section>
+  <section class="demo-panel celebration-demo space-top">
+      <div class="section-head flush">
+        <div><h2>記念日当日の演出を確認</h2><p class="subtle">プレゼントボックスが開く、お祝い演出を疑似的に切り替えられます。</p></div>
+        <button class="btn btn-secondary btn-sm" id="celebration-demo-toggle" type="button" aria-pressed="false">当日演出を試す</button>
+      </div>
+    </section></main>
+  
+  </template>
+<template id="screen-login" data-title="ログイン"><main class="auth-shell" id="main">
+    <section class="auth-story" aria-labelledby="concept-title">
+      <a class="brand" href="#login">
+        <span class="brand-mark" aria-hidden="true">Gift</span>
+        <span>プレゼント支援アプリ</span>
+      </a>
+      <div>
+        <p class="eyebrow">Thoughtful gift giving</p>
+        <h1 id="concept-title">聞かずに贈る、<span>粋なプレゼント。</span></h1>
+        <p class="lead">欲しいものをそっと預けて、記念日が近づいたら大切な人だけに公開します。</p>
+      </div>
+      <div class="notice">
+        <span aria-hidden="true">Note</span>
+        <div><strong>動作確認用モックアップ</strong><br>入力内容はブラウザ内だけに保存され、実際の認証や送信は行いません。</div>
+      </div>
+    </section>
+    <section class="auth-form" aria-labelledby="login-title">
+      <div>
+        <p class="eyebrow">Welcome back</p>
+        <h2 id="login-title">ログイン</h2>
+        <p class="subtle">体験版です。実際のパスワードは不要です。</p>
+      </div>
+      <form id="login-form">
+        <div class="field">
+          <label for="user-id">ユーザーID</label>
+          <input id="user-id" name="userId" type="text" value="akari_yamada" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">パスワード</label>
+          <input id="password" name="password" type="password" value="demo-only" autocomplete="off" readonly>
+        </div>
+        <label class="check-row">
+          <input type="checkbox" checked>
+          <span>ログイン状態を保持する</span>
+        </label>
+        <button class="btn" type="submit">ログイン</button>
+      </form>
+      <p class="auth-foot">アカウントをお持ちでない方は <a href="#register">新規登録</a></p>
+    </section>
+  </main>
+  </template>
+<template id="screen-joint-detail" data-title="共同記念日"><main class="page" id="main">
+    <div class="page-head">
+      <div><p class="eyebrow">Joint occasion</p><h1 id="joint-title">共同記念日</h1><p class="lead"><span data-profile-name>山田 あかり</span>さんと<span id="joint-partner-name">共同参加者</span>さんの記念日です。</p></div>
+      <div class="btn-row"><a class="btn btn-quiet" href="#home">ホームへ戻る</a><a class="btn btn-secondary" id="joint-edit-link" href="#anniversary-edit">記念日全体を編集</a></div>
+    </div>
+
+    <section class="hero-card joint-hero">
+      <div class="gift-box gift-box-large" aria-hidden="true"><span class="gift-lid"></span><span class="gift-ribbon"></span><span class="gift-body"></span></div>
+      <div><span class="badge">共同記念日・2人</span><p class="anniversary-date" id="joint-date">日付</p><p class="days-count" id="joint-countdown">読み込み中</p><p class="subtle">日付と公開日時は2人で共通です。記念日全体を編集できるのは作成者だけです。</p></div>
+    </section>
+
+    <section class="demo-panel space-top">
+      <div class="section-head flush"><div><h2>相手のリストの公開状態</h2><p class="subtle">既存の時限公開・予約・秘匿ルールを参加者別リストへ適用します。</p></div><div class="segmented" aria-label="デモ表示状態"><button type="button" data-joint-demo-mode="locked" aria-pressed="false">公開前</button><button type="button" data-joint-demo-mode="open" aria-pressed="true">公開後</button></div></div>
+    </section>
+
+    <div class="joint-lists space-top">
+      <section class="card card-body stack">
+        <div class="section-head flush"><div><p class="eyebrow">For me</p><h2>あなたのリスト</h2><p class="subtle">自分の候補だけを管理できます。予約情報は記念日前まで表示されません。</p></div><a class="btn btn-secondary btn-sm" id="joint-own-list-link" href="#wishlist">自分のリストを管理</a></div>
+        <div class="list" id="joint-own-list"></div>
+      </section>
+      <section class="card card-body stack">
+        <div class="section-head flush"><div><p class="eyebrow">For partner</p><h2><span id="joint-partner-heading">相手</span>さんのリスト</h2><p class="subtle">公開後は贈る側として候補を予約できます。</p></div><a class="btn btn-quiet btn-sm" href="#reservations">自分の予約を見る</a></div>
+        <div class="list" id="joint-partner-list" aria-live="polite"></div>
+      </section>
+    </div>
+    <section class="card card-body danger-zone space-top">
+      <div class="section-head flush"><div><h2>共同記念日を終了</h2><p class="subtle">解消または相手の退出時は、双方のリストを個人記念日へ分割し、共有相手と有効な予約をすべて解除します。</p></div><div class="btn-row"><button class="btn btn-quiet" id="simulate-partner-leave" type="button">相手の退出を疑似再現</button><button class="btn btn-danger" id="dissolve-joint" type="button">共同記念日を解消</button></div></div>
+    </section>
+  </main>
+  
+  </template>
+<template id="screen-received-gifts" data-title="もらったプレゼント"><main class="page" id="main">
+    <div class="page-head">
+      <div><p class="eyebrow">Received gifts</p><h1>もらったプレゼント</h1><p class="lead">記念日が終わった後に、もらったプレゼントと贈り主を振り返れます。</p></div>
+      <a class="btn btn-quiet" href="#home">ホームへ戻る</a>
+    </div>
+
+    <section class="hero-card received-gifts-hero">
+      <div>
+        <span class="badge">本人だけが閲覧可能</span>
+        <p class="days-count"><span id="gift-history-count">0</span>件</p>
+        <p class="subtle">保存されているプレゼントの記録</p>
+      </div>
+      <div class="notice notice-info"><span aria-hidden="true">♡</span><div><strong>予約履歴とは別の記録です</strong><br>記念日翌日の00:00 JSTに、終了時点で有効な予約から作成します。共同記念日では自分のリストの記録だけを表示します。</div></div>
+    </section>
+
+    <div class="section-head">
+      <div><p class="eyebrow">Gift memories</p><h2>プレゼント一覧</h2></div>
+      <div class="field compact-field"><label for="gift-year-filter">対象年度</label><select id="gift-year-filter"><option value="all">すべて</option></select></div>
+    </div>
+    <section class="list" id="gift-history-list" aria-live="polite"></section>
+
+    <div class="notice space-top"><span aria-hidden="true">Info</span><div><strong>保存する内容</strong><br>記念日名、対象年度、日付、商品名またはヒント本文、贈り主名を表示します。商品画像、URL、価格、メモは保存しません。</div></div>
+  </main>
+  
+  </template>
+<template id="screen-register" data-title="新規登録"><main class="auth-shell" id="main">
+    <section class="auth-story" aria-labelledby="concept-title">
+      <a class="brand" href="#login">
+        <span class="brand-mark" aria-hidden="true">Gift</span>
+        <span>プレゼント支援アプリ</span>
+      </a>
+      <div>
+        <p class="eyebrow">Start with one occasion</p>
+        <h1 id="concept-title">欲しい気持ちを、<span>さりげなく共有。</span></h1>
+        <div class="timeline">
+          <div class="timeline-item"><span class="timeline-dot">1</span><div><strong>記念日を登録</strong><p class="subtle">誕生日や記念日を登録します。</p></div></div>
+          <div class="timeline-item"><span class="timeline-dot">2</span><div><strong>欲しいものを登録</strong><p class="subtle">商品またはヒントを追加します。</p></div></div>
+          <div class="timeline-item"><span class="timeline-dot">3</span><div><strong>相手を選んで共有</strong><p class="subtle">指定した人にだけ公開します。</p></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="auth-form" aria-labelledby="register-title">
+      <div>
+        <p class="eyebrow">Create account</p>
+        <h2 id="register-title">新規登録</h2>
+        <p class="subtle">ユーザーIDとパスワードを設定します。</p>
+      </div>
+      <p class="subtle">体験版です。個人情報は入力しないでください。パスワードはデモ用です。</p><form id="register-form">
+        <div class="field">
+          <label for="user-id">ユーザーID</label>
+          <input id="user-id" name="userId" type="text" placeholder="例：akari_yamada" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">パスワード</label>
+          <input id="password" name="password" type="password" value="demo-only" autocomplete="off" readonly>
+        </div>
+        <div class="field">
+          <label for="password-confirm">確認用パスワード</label>
+          <input id="password-confirm" name="passwordConfirm" type="password" value="demo-only" autocomplete="off" readonly>
+        </div>
+        <label class="check-row">
+          <input type="checkbox" required>
+          <span>利用規約とプライバシーポリシーに同意する（仮）</span>
+        </label>
+        <button class="btn" type="submit">アカウントを作成</button>
+      </form>
+      <p class="auth-foot">すでにアカウントをお持ちの方は <a href="#login">ログイン</a></p>
+    </section>
+  </main>
+  </template>
+<template id="screen-reservations" data-title="予約一覧"><main class="page" id="main">
+    <div class="page-head"><div><p class="eyebrow">My reservations</p><h1>予約一覧</h1><p class="lead">あなたが贈る予定として登録したプレゼント候補です。</p></div><a class="btn btn-quiet" href="#home">記念日を探す</a></div>
+    <div class="notice"><span aria-hidden="true">Secret</span><div><strong>予約と贈り主の記録は別に管理</strong><br>予約は記念日当日の23:59 JSTまで取り消せます。記念日終了後の記録は「もらったプレゼント」画面で確認できます。</div></div>
+    <div class="section-head"><h2>予約中 <span class="badge"><span id="reservation-count">0</span>件</span></h2></div>
+    <div class="btn-row shop-actions"><a class="btn" href="#home">記念日から選ぶ</a><a class="btn btn-secondary" href="#shops">近くのお店を探す</a></div><section class="list" id="reservation-list" aria-live="polite"></section>
+    <div class="section-head"><div><p class="eyebrow">Received gifts</p><h2>記念日後の記録</h2></div><a class="btn btn-secondary btn-sm" href="#received-gifts">もらったプレゼントを見る</a></div>
+  </main>
+  
+  </template>
+<template id="screen-settings" data-title="設定"><main class="page" id="main">
+    <div class="page-head"><div><p class="eyebrow">Settings</p><h1>プロフィール・設定</h1><p class="lead">共有相手から見える表示名とアカウント情報を管理します。</p></div></div>
+    <div class="split-layout">
+      <form class="card card-body stack" id="profile-form">
+        <div><h2>プロフィール</h2><p class="subtle">表示名はフレンドや記念日グループの参加者に表示されます。</p></div>
+        <div class="field"><label for="profile-name">表示名</label><input id="profile-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="profile-user-id">ユーザーID</label><input id="profile-user-id" name="userId" type="text" autocomplete="username" readonly></div>
+        <button class="btn" type="submit">プロフィールを保存</button>
+      </form>
+      <aside class="stack">
+        <section class="card card-body stack"><div><h2>デモ設定</h2><p class="subtle">ブラウザに保存されたモックアップ用データを初期状態へ戻します。</p></div><button class="btn btn-secondary" type="button" data-action="reset-demo">デモデータを初期化</button><button class="btn btn-quiet" type="button" data-action="logout">ログアウト</button></section>
+        <section class="card card-body stack danger-zone"><div><h2>アカウント削除</h2><p class="subtle">アカウント、所有データ、フレンド関係、グループ参加関係、予約を物理削除します。ユーザーIDは再利用できますが、同じIDで作成された新しいアカウントへ以前の関係や記録は引き継ぎません。他の利用者が持つ贈り主記録には「表示名（退会済み）」として残ります。</p></div><button class="btn btn-danger" id="delete-account" type="button">アカウントを削除</button></section>
+      </aside>
+    </div>
+  <section class="card card-body stack key-settings">
+<div><p class="eyebrow">Google Maps</p><h2>地図の設定</h2></div>
+<p>アプリの中でお店や徒歩ルートを調べるには、ブラウザ用の API キーを設定してね。キーがなくても Google マップを別画面で開けるよ。</p>
+<form id="key-form" class="stack-sm" autocomplete="off">
+<div class="field"><label for="map-key">Google Maps API キー</label><input type="password" id="map-key" autocomplete="off" placeholder="このタブでのみ使用" required></div>
+<p class="subtle">自分のサイトに制限したキーを使ってください。API の利用には料金が発生する場合があります。</p>
+<div class="btn-row"><button class="btn" type="submit">このタブで使う</button><button class="btn btn-secondary" type="button" id="clear-key">キーを解除</button><a class="btn btn-quiet" href="#shops">お店を探す →</a></div>
+<p class="subtle" role="status" id="key-status"></p></form></section>
+</main>
+  
+  </template>
+<template id="screen-share" data-title="記念日グループ"><main class="page" id="main">
+    <div class="page-head">
+      <div><p class="eyebrow">Anniversary group</p><h1>記念日グループ</h1><p class="lead"><span id="share-title">記念日</span>へ招待するフレンドを選びます。</p></div>
+      <a class="btn btn-quiet" id="wishlist-link" href="#wishlist">欲しいものへ戻る</a>
+    </div>
+    <div class="split-layout">
+      <form class="card" id="share-form">
+        <div class="card-header"><div><h2>フレンドをアプリ内で招待</h2><p class="subtle">新しい参加者には招待を送り、相手が承認した時点で参加します。既存参加者のチェックを外すと共有を解除します。</p></div></div>
+        <div class="card-body stack"><div class="list" id="contact-list"></div><button class="btn" type="submit">招待・グループ設定を保存</button></div>
+      </form>
+      <aside class="stack">
+        <section class="card card-body stack">
+          <div><p class="eyebrow">Group invitation</p><h2>招待リンク</h2><p class="subtle">発行から7日間、一人一回だけ利用できます。参加前に記念日名と招待者を確認し、承認または拒否します。</p></div>
+          <div class="field"><label for="group-invite-link">グループ招待リンク</label><input id="group-invite-link" type="text" readonly></div>
+          <p class="link-policy"><span class="status status-open">7日間有効</span><span class="status status-locked">一人一回</span><span>手動失効なし</span></p>
+          <div class="btn-row"><button class="btn btn-secondary" id="copy-group-link" type="button">リンクをコピー</button><button class="btn btn-quiet" id="preview-group-link" type="button">受信時の確認を試す</button></div>
+        </section>
+        <form class="card card-body stack" id="friend-search-form">
+          <div><p class="eyebrow">Friend request</p><h2>ユーザーIDでフレンド申請</h2><p class="subtle">フレンド登録は記念日グループへの参加とは別に管理されます。</p></div>
+          <div class="field"><label for="friend-user-id">ユーザーID</label><input id="friend-user-id" name="friendUserId" type="text" placeholder="例：sakura_takahashi" required></div>
+          <button class="btn btn-secondary" type="submit">フレンド申請を送る</button>
+        </form>
+        <section class="card card-body stack">
+          <div><h2>フレンド申請用リンク</h2><p class="subtle">発行から7日間、一人一回だけ利用できます。リンクを開いた利用者には申請前の確認を表示します。</p></div>
+          <div class="field"><label for="friend-request-link">フレンド申請用リンク</label><input id="friend-request-link" type="text" readonly></div>
+          <p class="link-policy"><span class="status status-open">7日間有効</span><span class="status status-locked">一人一回</span><span>手動失効なし</span></p>
+          <div class="btn-row"><button class="btn btn-secondary" id="copy-friend-link" type="button">リンクをコピー</button><button class="btn btn-quiet" id="preview-friend-link" type="button">申請確認を試す</button></div>
+        </section>
+        <div class="notice notice-info"><span aria-hidden="true">Lock</span><div><strong>公開範囲限定</strong><br>グループから解除した利用者は閲覧できなくなり、その利用者の既存予約も解除されます。フレンド関係は維持されます。</div></div>
+      </aside>
+    </div>
+    <div class="grid-2 space-top">
+      <section class="card card-body stack">
+        <div><p class="eyebrow">Pending requests</p><h2>届いたフレンド申請</h2><p class="subtle">承認するまでフレンド関係は成立しません。</p></div>
+        <div class="list" id="pending-friend-requests" aria-live="polite"></div>
+      </section>
+      <section class="card card-body stack">
+        <div><p class="eyebrow">Pending invitations</p><h2>届いた記念日グループ招待</h2><p class="subtle">記念日名と招待者を確認して参加または拒否します。</p></div>
+        <div class="list" id="pending-group-invitations" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+  
+  </template>
+<template id="screen-shared-detail" data-title="共有された記念日"><main class="page" id="main">
+    <div class="page-head"><div><p class="eyebrow">Shared occasion</p><h1 id="shared-title">共有された記念日</h1><p class="lead"><span id="shared-owner">共有相手</span>さんから共有されています。</p></div><a class="btn btn-quiet" href="#home">ホームへ戻る</a></div>
+
+    <section class="hero-card">
+      <div class="page-head">
+        <div><span class="status status-open" id="reveal-status">公開中</span><p class="anniversary-date" id="shared-date">日付</p><p class="days-count" id="shared-days">あと0日</p></div>
+        <div class="metric"><strong id="shared-count">0</strong><span>登録されている候補</span></div>
+      </div>
+      <div class="notice notice-info" id="locked-message" hidden><span aria-hidden="true">Lock</span><div><strong>リストはまだ非公開です</strong><br><span id="reveal-date">公開日</span>になると、商品やヒントを確認できます。</div></div>
+      <div class="notice" id="open-message"><span aria-hidden="true">Open</span><div><strong>リストが公開されました</strong><br>商品やヒントを参考に、贈るプレゼントを選んでください。</div></div>
+    </section>
+
+    <section class="demo-panel space-top">
+      <div class="section-head flush"><div><h2>公開状態を確認</h2><p class="subtle">実際のアプリではサーバー時刻で自動判定します。</p></div><div class="segmented" aria-label="デモ表示状態"><button type="button" data-demo-mode="locked" aria-pressed="false">公開前</button><button type="button" data-demo-mode="open" aria-pressed="true">公開後</button></div></div>
+    </section>
+
+    <div class="section-head"><div><p class="eyebrow">Wish list</p><h2>欲しいもの</h2></div><a class="btn btn-secondary btn-sm" href="#reservations">自分の予約を見る</a></div>
+    <section class="list" id="shared-wishlist" aria-live="polite"></section>
+
+    <div class="notice notice-warning space-top"><span aria-hidden="true">!</span><div><strong>予約について</strong><br>予約した本人は記念日当日の23:59 JSTまで取り消せます。取消後は未予約へ戻り、再予約できます。予約者名は参加者同士にのみ表示されます。</div></div>
+    <section class="card card-body danger-zone space-top">
+      <div class="section-head flush"><div><h2>記念日グループから退出</h2><p class="subtle">退出すると閲覧できなくなり、この記念日に対する自分の予約はすべて解除されます。フレンド関係と確定済みの贈り主記録は残ります。</p></div><button class="btn btn-danger" id="leave-shared-group" type="button">グループから退出</button></div>
+    </section>
+  </main>
+  
+  </template>
+<template id="screen-wishlist" data-title="欲しいもの管理"><main class="page" id="main">
+    <div class="page-head">
+      <div><p class="eyebrow">Wish list</p><h1 id="wishlist-title">欲しいもの管理</h1><p class="lead">商品名を登録するか、選ぶ余地を残すヒントを登録できます。</p></div>
+      <div class="btn-row"><button class="btn" id="add-item" type="button">候補を追加</button><a class="btn btn-secondary" id="share-link" href="#share">記念日グループへ</a></div>
+    </div>
+    <div class="notice"><span aria-hidden="true">Eye</span><div><strong>記念日前は予約情報を表示しません</strong><br>記念日当日の00:00～23:59 JSTのみ、予約状況と予約者名を表示します。候補の編集・削除結果から予約の有無は判別できません。</div></div>
+    <section class="demo-panel space-top">
+      <div class="section-head flush"><div><h2>所有者側の表示確認</h2><p class="subtle">実際のアプリではJSTの日時で自動判定します。</p></div><div class="segmented" aria-label="所有者側の予約表示デモ"><button type="button" data-owner-reservation-mode="hidden" aria-pressed="true">記念日前</button><button type="button" data-owner-reservation-mode="anniversary-day" aria-pressed="false">記念日当日</button></div></div>
+    </section>
+    <div class="section-head"><h2>登録した候補 <span class="badge"><span id="item-count">0</span> / 20件</span></h2></div>
+    <section class="list" id="wishlist-items" aria-label="欲しいものの一覧"></section>
+  </main>
+  <div class="modal-backdrop" id="item-modal-backdrop" hidden>
+    <section class="modal" id="item-modal" role="dialog" aria-modal="true" aria-labelledby="item-modal-title" hidden>
+      <div class="page-head"><div><p class="eyebrow">Wish item</p><h2 id="item-modal-title">候補を追加</h2></div><button class="icon-btn" type="button" data-close-modal aria-label="閉じる">Close</button></div>
+      <form class="stack" id="item-form">
+        <fieldset class="field fieldset-reset"><legend class="field-label">候補の種類</legend><div class="radio-grid"><label class="radio-card"><input type="radio" name="type" value="product" checked><span><strong>商品</strong><br><span class="subtle">商品名と任意の商品情報を登録</span></span></label><label class="radio-card"><input type="radio" name="type" value="hint"><span><strong>ヒント</strong><br><span class="subtle">手動テキストだけを登録して公開</span></span></label></div></fieldset>
+        <div class="field"><label for="item-title"><span id="item-title-label">商品名</span> <span aria-label="必須">*</span></label><input id="item-title" name="title" type="text" placeholder="例：ワイヤレスイヤホン" required></div>
+        <div class="field" data-product-field><label for="item-image">画像（任意）</label><input id="item-image" name="image" type="file" accept="image/*"><p class="field-help" id="current-image-name">画像は選択されていません。</p></div>
+        <div class="field" data-product-field><label for="item-url">商品URL（任意）</label><input id="item-url" name="url" type="url" placeholder="https://example.com/item"></div>
+        <div class="field" data-product-field><label for="item-price">価格（任意）</label><input id="item-price" name="price" type="number" min="0" step="1" placeholder="例：12800"></div>
+        <div class="field" data-product-field><label for="item-note">メモ（任意）</label><textarea id="item-note" name="note" placeholder="例：白かベージュが好み"></textarea></div>
+        <div class="btn-row"><button class="btn" type="submit">保存</button><button class="btn btn-quiet" type="button" data-close-modal>キャンセル</button></div>
+      </form>
+    </section>
+  </div>
+  
+  </template>
+<template id="screen-ideas" data-title="ギフトメニュー"><main id="main" class="page ideas"><div class="page-head"><a class="btn btn-secondary btn-sm" href="#home">← ホーム</a><button class="btn plans">マイプラン</button></div><section id="menu"><div class="wrap"><div class="sh"><p class="eyebrow">GIFT MENU</p>
+<h2>どんな日に、何を贈る？</h2><p class="lead">ピンときたら、選んでみて。あとから自由に変えられるよ。</p></div>
+<div class="grid g3 choices">
+<article class="card combo"><span class="tag" style="background:#ffd23f">誕生日</span>
+<svg aria-hidden="true" viewBox="0 0 100 100"><use href="#cake"/></svg>
+<h3>朝いちばんのケーキ</h3><p>いつもの朝ごはんを、今日は大好きなケーキに。寝起きの顔が楽しみだね。</p><button type="button" data-idea="お気に入りのお店のケーキ" aria-label="朝いちばんのケーキでプランを作る">これにする <span>→</span></button></article>
+<article class="card combo"><span class="tag" style="background:#b6f0c8">記念日</span>
+<svg aria-hidden="true" viewBox="0 0 100 100"><use href="#mail"/></svg>
+<h3>初デートの招待状</h3><p>初めてふたりで行ったお店の写真に、「もう一度、ここで待ち合わせしよう」。</p><button type="button" data-idea="手作りのデート招待状" aria-label="初デートの招待状でプランを作る">これにする <span>→</span></button></article>
+<article class="card combo"><span class="tag" style="background:#ffe1ec">なんでもない日</span>
+<svg aria-hidden="true" viewBox="0 0 100 100"><use href="#cup"/></svg>
+<h3>おそろいのマグ</h3><p>あの人が気になってたマグカップ。「これで一緒にココアを飲もうね」って渡そう。</p><button type="button" data-idea="おそろいのマグカップ" aria-label="おそろいのマグでプランを作る">これにする <span>→</span></button></article></div>
+<div class="extras"><h3>ちょっと添えるなら？</h3><p>好きなものを選ぶと、プランのメモに追加できるよ。</p></div>
+<div class="grid g4"><button type="button" class="card extra" aria-pressed="false" data-note="「いつもありがとう」を手書きのカードに。">手書きのカード<b aria-hidden="true">＋</b></button>
+<button type="button" class="card extra" aria-pressed="false" data-note="一緒に撮ったお気に入りの写真を添える。">思い出の写真<b aria-hidden="true">＋</b></button>
+<button type="button" class="card extra" aria-pressed="false" data-note="あの人の好きなおやつをこっそり入れる。">好きなおやつ<b aria-hidden="true">＋</b></button>
+<button type="button" class="card extra" aria-pressed="false" data-note="あの人が好きな色の花を一輪添える。">お花を一輪<b aria-hidden="true">＋</b></button></div>
+<div class="row addRow" hidden><button type="button" id="add" class="btn btn-primary">メモに追加する ↓</button></div>
+</div></section>
+<section id="book"><div class="wrap bk">
+<div class="sh"><div class="eyebrow" lang="en">MAKE A PLAN</div><h2 id="formTitle">あの人に、何を贈る？</h2><p>思いついたことから、書いてみよう。</p></div>
+<form id="plan" class="card"><div class="grid g2">
+<label>贈る相手<input required name="person" placeholder="名前やニックネーム" maxlength="60" pattern=".*\S.*"></label>
+<label>贈る日 <small>（あとで決めてもOK）</small><input type="date" name="day"></label></div>
+<label>プレゼントのアイデア<input name="what" required placeholder="おそろいのマグカップ" maxlength="160" pattern=".*\S.*"></label>
+<label>メッセージや渡し方のメモ<textarea rows="3" name="note" placeholder="一緒にココアを飲もうね。" maxlength="600"></textarea></label>
+<div class="row"><button class="btn btn-primary" type="submit"><svg class="i"><use href="#bookmark"/></svg>プランを保存する</button><button class="link" type="button" id="cancel" hidden>編集をやめる</button></div>
+<p class="fine" id="status" role="status">プランはこのブラウザにだけ保存されます。</p></form>
+</div></section>
+</main>
+
+<dialog id="saved" aria-labelledby="savedTitle"><div class="dialogHead"><h2 id="savedTitle">マイプラン</h2><button type="button" aria-label="閉じる" id="close">×</button></div><div id="records"></div><button class="btn btn-primary" id="newPlan">新しいプランを作る</button></dialog>
+</template>
+<template id="screen-shops" data-title="お店を探す"><main id="main" class="page">
+<div class="page-head"><div><p class="eyebrow">GIFT SHOP FINDER</p><h1>どこで買おう？</h1><p class="lead">駅名や郵便番号と、探したいものを入れてみて。</p></div><a class="btn btn-secondary" href="#reservations">予約一覧へ</a></div>
+<section class="card card-body stack">
+<form id="find-stores" class="search-fields">
+<div class="field"><label for="area">エリア・駅名・郵便番号</label><input id="area" value="大阪駅" required maxlength="100" pattern=".*\S.*"></div>
+<div class="field"><label for="keyword">商品・お店のキーワード</label><input id="keyword" required maxlength="120" pattern=".*\S.*" value="ギフトショップ"></div>
+<button class="btn" id="search-btn" type="submit">お店を検索</button>
+</form>
+<div class="btn-row" id="categories"><button class="btn btn-secondary btn-sm">花屋</button><button class="btn btn-secondary btn-sm">雑貨店</button><button class="btn btn-secondary btn-sm">ケーキ屋</button><button class="btn btn-secondary btn-sm">家電量販店</button>
+<button id="locate" class="btn btn-quiet btn-sm">◎ 現在地を使う</button></div>
+<div class="shop-grid">
+<div><div id="map_canvas"><div id="placeholder"><svg aria-hidden="true" viewBox="0 0 540 540"><use href="#van"/></svg><h2>近くのお店を探そう</h2><p>アプリ内に地図を表示するには、<a href="#settings?map=1">設定で API キーを追加</a>してね。</p></div></div>
+<p id="trip" role="status"></p></div>
+<div class="shop-right">
+<p role="status" id="map-message"></p>
+<div id="shops-list"></div>
+<a class="btn btn-secondary" id="external" target="_blank" rel="noopener noreferrer">Google マップで探す ↗</a>
+<a href="#settings?map=1" class="map-settings">地図の設定</a>
+</div></div></section></main>
+</template>
+<script src="app.js"></script>
+<script src="ideas.js"></script>
+<script src="maps.js"></script>
+<script src="navigation.js"></script>
+</body></html>
